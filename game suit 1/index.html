@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissor Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Rock Paper Scissor</h1>
+    <!-- papan score -->
+    <div class="papan-score">
+      <div class="papan-player">
+        <div class="nama-player">Player</div>
+        <div id="score-player" class="score-player">0</div>
+      </div>
+      <div class="papan-computer">
+        <div class="nama-computer">Computer</div>
+        <div id="score-computer" class="score-computer">0</div>
+      </div>
+    </div>
+    <!--papan permainan-->
+    <div class="papan-permainan">
+      <div class="image-player">
+        <img
+          id="image-player"
+          src="images/paper-player.png"
+          alt=""
+          width="300px"
+          height="200px"
+        />
+      </div>
+      <div class="image-computer">
+        <img
+          id="image-computer"
+          src="images/paper-computer.png"
+          alt=""
+          width="300px"
+          height="200px"
+        />
+      </div>
+    </div>
+    <!--papan button-->
+    <div class="papan-button">
+      <button class="play-btn" onclick="play('rock')">Rock</button>
+      <button class="play-btn" onclick="play('paper')">Paper</button>
+      <button class="play-btn" onclick="play('scissor')">Scissor</button>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
